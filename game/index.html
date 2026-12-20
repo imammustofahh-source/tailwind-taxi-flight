@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAILWIND TAXI — the island wind only blows one way</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="960" aria-label="Tailwind Taxi flight game canvas"></canvas>
+  <div id="helpbar">
+    <span><b>W / ↑</b> climb</span>
+    <span><b>S / ↓</b> dive</span>
+    <span><b>A D / ← →</b> throttle</span>
+    <span><b>SPACE</b> land / board</span>
+    <span><b>ENTER</b> next screen</span>
+    <span><b>Mouse</b> pick fares &amp; planes</span>
+  </div>
+</main>
+<script src="data-strips.js"></script>
+<script src="data-planes-fares.js"></script>
+<script src="wind-weather.js"></script>
+<script src="flight-model.js"></script>
+<script src="render-sky-terrain.js"></script>
+<script src="render-plane-hud.js"></script>
+<script src="screens-chart-board.js"></script>
+<script src="screens-season.js"></script>
+<script src="game-state.js"></script>
+<script src="input-main.js"></script>
+</body>
+</html>
